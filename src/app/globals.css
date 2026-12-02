@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@import "highlight.js/styles/github.css";
+
+:root {
+  --background: #eef3fb;
+  --foreground: #1d2a44;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: #2f6fed;
+  --color-brand-dark: #1f56c7;
+  --color-brand-soft: #e8f0fe;
+  --color-brand-line: #c9dafb;
+  --color-ink: #1d2a44;
+  --color-muted: #7a879f;
+  --color-line: #e3e9f4;
+  --color-wrong: #f08a4b;
+  --color-wrong-soft: #fdeee4;
+  --color-ok: #1e9e6a;
+  --color-ok-soft: #e3f6ee;
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --shadow-card: 0 8px 30px -12px rgb(47 111 237 / 0.18);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* 문제/해설 Markdown */
+.prose-note {
+  line-height: 1.75;
+  word-break: keep-all;
+}
+.prose-note > * + * {
+  margin-top: 0.75em;
+}
+.prose-note h1,
+.prose-note h2,
+.prose-note h3 {
+  font-weight: 700;
+  margin-top: 1.2em;
+}
+.prose-note ul {
+  list-style: disc;
+  padding-left: 1.4em;
+}
+.prose-note ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+}
+.prose-note code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: #f1f4fa;
+  border-radius: 6px;
+  padding: 0.1em 0.35em;
+}
+.prose-note pre {
+  background: #f7f9fd;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  padding: 1em 1.1em;
+  overflow-x: auto;
+}
+.prose-note pre code {
+  background: transparent;
+  padding: 0;
+}
+.prose-note pre code.hljs {
+  background: transparent;
+  padding: 0;
+}
+.prose-note table {
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+.prose-note th,
+.prose-note td {
+  border: 1px solid var(--color-line);
+  padding: 0.4em 0.8em;
+}
+.prose-note th {
+  background: #f4f7fc;
+}
+.prose-note blockquote {
+  border-left: 3px solid var(--color-brand-line);
+  padding-left: 0.9em;
+  color: #4b5a78;
+}
+.prose-note img {
+  max-width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--color-line);
+}
+.prose-note strong {
+  font-weight: 700;
+}
+
+/* 수식이 넓으면 가로 스크롤 */
+.prose-note .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25em 0;
+}
+/* 선지 안 내용 */
+.prose-inline code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: #f1f4fa;
+  border-radius: 6px;
+  padding: 0.1em 0.35em;
+}
+.prose-inline img {
+  display: inline-block;
+  max-height: 160px;
+  border-radius: 10px;
+  border: 1px solid var(--color-line);
+  vertical-align: middle;
+}

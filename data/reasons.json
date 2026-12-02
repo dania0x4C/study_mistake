@@ -1,0 +1,26 @@
+[
+  {
+    "id": "concept",
+    "label": "개념 부족"
+  },
+  {
+    "id": "memory",
+    "label": "암기 부족"
+  },
+  {
+    "id": "trap",
+    "label": "함정/문제 오독"
+  },
+  {
+    "id": "calc",
+    "label": "계산 실수"
+  },
+  {
+    "id": "time",
+    "label": "시간 부족"
+  },
+  {
+    "id": "confused",
+    "label": "헷갈린 선지"
+  }
+]
